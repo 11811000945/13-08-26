@@ -1,0 +1,13 @@
+<DOCTYPE html>
+<html>
+<head>
+<style>
+. box {
+  background-color: gold:
+     }
+</style>
+</head>
+<body>
+ <div class = "box">Box</div>
+ </body>
+ </html>
